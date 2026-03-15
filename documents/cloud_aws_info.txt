@@ -1,0 +1,74 @@
+Cloud Computing and AWS Information
+=====================================
+
+What is Cloud Computing
+-----------------------
+Cloud computing is the delivery of computing services including servers, storage, databases, networking, software, and analytics over the internet.
+Cloud computing allows companies to rent technology resources instead of owning physical servers.
+The main benefit of cloud computing is paying only for what you use, scaling instantly, and reducing infrastructure costs.
+
+Types of Cloud Computing Models
+--------------------------------
+IaaS (Infrastructure as a Service) - Rent raw infrastructure like servers and storage. Example: AWS EC2.
+PaaS (Platform as a Service) - Rent platform to build apps without managing servers. Example: AWS Elastic Beanstalk.
+SaaS (Software as a Service) - Ready to use software over the internet. Example: Gmail, Zoom.
+
+What is AWS
+-----------
+AWS stands for Amazon Web Services.
+AWS is the world's largest and most widely adopted cloud platform.
+AWS offers over 200 services including computing, storage, databases, AI, and networking.
+AWS is used by millions of companies worldwide including startups and enterprises.
+AWS follows a pay-as-you-go pricing model.
+
+Key AWS Services
+----------------
+S3 (Simple Storage Service) - Object storage service for storing any type of file like documents, images, videos.
+EC2 (Elastic Compute Cloud) - Virtual servers in the cloud.
+Lambda - Serverless computing service that runs code without managing servers.
+IAM (Identity and Access Management) - Controls who can access what on AWS.
+AWS Bedrock - Fully managed service providing access to AI foundation models like Claude, Titan, and Llama.
+RDS - Managed relational database service.
+CloudWatch - Monitoring and logging service.
+
+What is AWS Bedrock
+-------------------
+AWS Bedrock is a fully managed service that provides access to powerful AI foundation models via API.
+AWS Bedrock supports multiple foundation models including Amazon Titan, Anthropic Claude, Meta Llama, and others.
+AWS Bedrock allows developers to build AI applications without training or hosting their own models.
+AWS Bedrock supports RAG (Retrieval Augmented Generation) through its Knowledge Base feature.
+AWS Bedrock is serverless - no infrastructure management required.
+
+What is RAG
+-----------
+RAG stands for Retrieval Augmented Generation.
+RAG is a technique that combines document retrieval with AI text generation.
+RAG allows AI models to answer questions based on specific documents rather than just training data.
+RAG reduces AI hallucination by grounding answers in real documents.
+RAG flow: User asks question, system retrieves relevant document chunks, AI generates answer based on those chunks.
+
+What is Serverless Architecture
+--------------------------------
+Serverless architecture means running code without managing servers.
+In serverless, the cloud provider manages all infrastructure automatically.
+Serverless scales automatically based on demand.
+Serverless follows a pay-per-execution model - you only pay when your code runs.
+AWS Lambda is the main serverless computing service on AWS.
+Serverless is ideal for event-driven applications, APIs, and data processing.
+
+What is Microservices
+---------------------
+Microservices is an architectural style where an application is split into small independent services.
+Each microservice does one specific job and can be deployed independently.
+Microservices communicate with each other via REST APIs.
+Benefits of microservices include independent scaling, fault isolation, and faster deployment.
+Microservices contrast with monolithic architecture where everything is in one application.
+Docker and Kubernetes are commonly used tools for managing microservices.
+
+What is CI/CD
+-------------
+CI stands for Continuous Integration - automatically testing code every time it is pushed to a repository.
+CD stands for Continuous Deployment - automatically deploying code after tests pass.
+CI/CD pipelines automate the entire process from code push to production deployment.
+GitHub Actions is a popular CI/CD tool built into GitHub.
+CI/CD reduces manual errors and speeds up software delivery.

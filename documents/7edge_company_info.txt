@@ -1,0 +1,89 @@
+7Edge Company Information
+=========================
+
+About 7Edge
+-----------
+7Edge is a Digital Product Engineering Company based in Bengaluru, India. 
+7Edge is known as "The Internet First Company". 
+7Edge specializes in crafting modern applications with cloud-native services, focusing on microservices and serverless architecture for enterprises and startups worldwide.
+
+Core Values of 7Edge
+--------------------
+7Edge is built on 7 core values:
+1. Productivity - Doing more with less, efficiently delivering results.
+2. Creativity - Innovative problem solving and fresh thinking.
+3. Knowledge - Continuous learning and staying updated with technology.
+4. Collaboration - Putting minds together to work through problems and deliver complete solutions.
+5. Transparency - Accurate and timely disclosure of information for collaborative decision making.
+6. Reliability - Timely deliveries, being the best possible choice for customers.
+7. Quality - No shortcuts, excellence in everything delivered.
+
+What 7Edge Does
+---------------
+7Edge builds digital products using modern technologies including:
+- Cloud-native application development
+- Microservices architecture
+- Serverless architecture
+- REST API development
+- DevOps and CI/CD pipelines
+- Frontend development with React and modern frameworks
+- Backend development with Node.js and related technologies
+- Database design with SQL and NoSQL databases
+- AWS cloud services integration
+
+7Edge Technology Stack
+----------------------
+7Edge works with the following technologies:
+- Programming Languages: JavaScript, TypeScript, Python, Java
+- Frontend: React.js, Redux, HTML, CSS
+- Backend: Node.js, Express.js
+- Cloud: AWS (Amazon Web Services), including Bedrock, S3, Lambda
+- Databases: MySQL, MongoDB, PostgreSQL
+- DevOps: Git, GitHub, CI/CD pipelines, Docker, Kubernetes
+- Architecture: Microservices, Serverless, Cloud-Native
+
+7Edge Services
+--------------
+7Edge offers the following services to clients:
+- Digital product engineering
+- Cloud migration and cloud-native development
+- Custom software development
+- API design and development
+- UI/UX design and implementation
+- DevOps consulting and automation
+- AI and machine learning integration
+
+7Edge Work Culture
+------------------
+7Edge has a young, passionate and tech-savvy team of professionals.
+The company believes in a collaborative and innovative work environment.
+7Edge conducts regular team-building events and company outings.
+The company has a culture of appreciation with Peer and Spot Recognition programs.
+7Edge provides personalized learning opportunities to enhance careers.
+7Edge offers comprehensive health insurance and wellness programs.
+
+7Edge Hiring - Software Engineer Intern Role
+--------------------------------------------
+7Edge is looking for Software Engineer Interns with the following skills:
+- Proficiency in JavaScript, TypeScript, Python or Java
+- Understanding of REST APIs and web fundamentals
+- Familiarity with Git and version control workflows
+- Knowledge of SQL and NoSQL databases
+- Ability to work in Agile teams
+- Experience with React, Node.js or similar frameworks is preferred
+- Exposure to cloud technologies like AWS is preferred
+- Understanding of microservices and distributed systems is preferred
+
+The Software Engineer Intern at 7Edge will:
+- Write clean and maintainable code
+- Work with CI/CD pipelines and Git workflows
+- Collaborate with Cloud Native Engineers, QA, DevOps, UI/UX teams
+- Participate in Agile ceremonies like standups, refinements and retrospectives
+- Work location is Mangaluru
+- Work timing is 9:30 AM to 6:30 PM
+
+7Edge Location
+--------------
+7Edge headquarters is in Bengaluru, India.
+The Software Engineer Intern work location is Mangaluru, India.
+7Edge serves clients globally across enterprises and startups.
